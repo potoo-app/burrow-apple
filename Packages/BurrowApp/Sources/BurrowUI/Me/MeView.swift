@@ -71,7 +71,7 @@ struct AboutView: View {
             }
             Section {
                 Text("Burrow connects your devices and your friends' devices directly, through relays only when a direct path is not possible. Nothing about you is kept on a server.")
-                Link("Source Code", destination: URL(string: "https://github.com/Lumysia/burrow-apple")!)
+                Link("Source Code", destination: URL(string: "https://github.com/potoo-app/burrow-apple")!)
             } footer: {
                 Text("AGPL-3.0-or-later")
             }

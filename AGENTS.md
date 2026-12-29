@@ -1,6 +1,6 @@
 # Burrow for Apple platforms
 
-A native app for iPhone, iPad and Mac on top of [Burrow](https://github.com/Lumysia/burrow), a friends circle with no servers: one identity on several devices, friends, direct messages with attachments, groups, moments, profiles, delivery and read state, relays and push. Burrow's Rust core does the networking, cryptography and storage; its Swift package provides `BurrowKit` (the bindings and storage) and `BurrowModel` (observable app state shared by every Burrow app). This repo is the app: screens, navigation, platform integration and the app's own look.
+A native app for iPhone, iPad and Mac on top of [Burrow](https://github.com/potoo-app/burrow), a friends circle with no servers: one identity on several devices, friends, direct messages with attachments, groups, moments, profiles, delivery and read state, relays and push. Burrow's Rust core does the networking, cryptography and storage; its Swift package provides `BurrowKit` (the bindings and storage) and `BurrowModel` (observable app state shared by every Burrow app). This repo is the app: screens, navigation, platform integration and the app's own look.
 
 ## Layout
 

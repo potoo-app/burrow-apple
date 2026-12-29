@@ -1,6 +1,6 @@
 # Burrow
 
-A friends circle for iPhone, iPad and Mac with no servers in between, built on [Burrow](https://github.com/Lumysia/burrow): one identity on all your devices, friends, messages with photos and files, groups, moments and profiles, passed directly from device to device.
+A friends circle for iPhone, iPad and Mac with no servers in between, built on [Burrow](https://github.com/potoo-app/burrow): one identity on all your devices, friends, messages with photos and files, groups, moments and profiles, passed directly from device to device.
 
 ## Building
 
